@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salman Ahzam | Portofolio</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#home" class="logo">Salmanaly<span>.</span></a>
+        
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">Celoteh</a>
+            <a href="#achievements">Pencapaian</a>
+            <a href="#skills">Keahlian</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+
+        <div class="mobile-menu-icon">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-text">
+            <span class="greeting">Halo, saya</span>
+            <h1 class="name">Salman Ahzam</h1>
+            <h3 class="role">Fasilitator, Atlet, & Fg.</h3>
+            <p class="description">
+                <strong> Manusia biasa </strong>. 
+                Yang senang memotret, membaca, olahraga, dan berkelana.
+            </p>
+            <div class="home-btn">
+                <a href="#contact" class="btn-primary">Hubungi Saya</a>
+                <a href="#about" class="btn-secondary">Lihat Profil</a>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <div class="img-box">
+                <svg class="blob-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="#00ADB5" d="M44.7,-76.4C58.9,-69.2,71.8,-59.1,81.6,-46.6C91.4,-34.1,98.1,-19.2,95.8,-4.9C93.5,9.3,82.2,22.9,71,33.9C59.8,44.9,48.7,53.3,37,60.8C25.3,68.3,13,74.9,-0.6,75.9C-14.2,76.9,-27.1,72.3,-38.4,64.2C-49.7,56.1,-59.4,44.5,-66.3,31.7C-73.2,18.9,-77.3,4.9,-74.8,-8.2C-72.3,-21.3,-63.2,-33.5,-52.7,-43.3C-42.2,-53.1,-30.3,-60.5,-17.8,-67.2C-5.3,-73.9,7.8,-79.9,21.5,-80.4C35.2,-80.9,49.4,-75.9,44.7,-76.4Z" transform="translate(100 100)" />
+                </svg>
+                <img src="./img/profil.png" alt="Foto Salman Ahzam">
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="section-header">
+            <h2 class="heading">Tentang <span>Saya</span></h2>
+            <p class="sub-heading">Siapa saya dibalik lensa dan gelanggang</p>
+        </div>
+        
+        <div class="about-content">
+            <div class="about-card">
+                <p>
+                    Saya adalah seorang visualis dan petarung dari <strong>Brebes Selatan</strong>. 
+                    Dari hembusan angin pesantren yang menenangkan jiwa, saya merentangkan langkah sebagai penjejak makna. saya adalah narator yang berbicara melalui bidikan lensa kamera, mengabdikan bidikan yang fana. Dalam setiap pementasan kata di hadapan khalayak, tersimpan energi seorang pendekar Pencak Silat yang menguasai arena. Puncak-puncak gunung adalah mihrob pengabdian, tempat saya mencari <em>harmoni antara ilmu dan aksi</em>.
+                </p>
+                <ul class="about-list">
+                    <li><i class="fas fa-check-circle"></i> Fotografer </li>
+                    <li><i class="fas fa-check-circle"></i> Atlet Pencak Silat</li>
+                    <li><i class="fas fa-check-circle"></i> Public Speaker</li>
+                    <li><i class="fas fa-check-circle"></i> Enthusiastic Traveler</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="achievements" id="achievements">
+        <div class="section-header">
+            <h2 class="heading">Pencapaian <span>Terbaru</span></h2>
+        </div>
+
+        <div class="card-container">
+            <div class="card clickable-card" data-modal="modal-silat">
+                <div class="card-icon"><i class="fas fa-trophy"></i></div>
+                <h3> Prestasi </h3>
+                <p>Documentation of achievements</p>
+            </div>
+            <div class="card clickable-card" data-modal="modal-pameran">
+                <div class="card-icon"><i class="fas fa-camera-retro"></i></div>
+                <h3>Pameran Visual</h3>
+                <p>Job collaboration whith Galery Bustan</p>
+            </div>
+            <div class="card clickable-card" data-modal="modal-ekspedisi">
+                <div class="card-icon"><i class="fas fa-map-marked-alt"></i></div>
+                <h3>Ekspedisi</h3>
+                <p>Trevel Documentation</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="skills" id="skills">
+        <div class="section-header">
+            <h2 class="heading">Keahlian <span>Saya</span></h2>
+        </div>
+        
+        <div class="card-container">
+            <div class="skill-box">
+                <h3>Fotografi</h3>
+                <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-box">
+                <h3>Public Speaking</h3>
+                <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-box">
+                <h3>Editing (Lr/Ps)</h3>
+                <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+            </div>
+            <div class="skill-box">
+                <h3>Bela Diri</h3>
+                <div class="progress-bar"><div class="progress" style="width: 95%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <h2 class="heading">Mari <span>Terhubung</span></h2>
+            <p class="sub-heading">ready to collaborate on visual projects or interesting discussions</p>
+        </div>
+
+        <div class="contact-wrapper">
+            <a href="https://instagram.com/" target="_blank" class="contact-card">
+                <i class="fab fa-instagram"></i>
+                <span>@slmn.azm</span>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=salmanalmursyidin@gmail.com" target="_blank" class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <span>salmanalmursyidin@gmail.com</span>
+            </a>
+            <a href="https://wa.me/6285716273835" target="_blank" class="contact-card">
+                <i class="fab fa-whatsapp"></i>
+                <span>WhatsApp</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Salman Ahzam. Dibuat dengan <i class="fas fa-heart" style="color: var(--main-color);"></i> di Purwokerto.</p>
+    </footer>
+
+<!-- pencapaian-pencapaian  -->
+
+    <div id="modal-silat" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2>🏅 Perolehan Juara  </h2>
+                <p>Disiplin dan semangat bertarung di gelanggang melatih mental untuk semua aspek kehidupan. Kemenangan ini adalah buah dari latihan yang konsisten dan dedikasi pada Pencak Silat.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="./img/piagam.jpeg" alt="Sertifikat juara">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/piala.jpeg" alt="penghargaan juara umum">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/foto bersama.jpeg" alt="Foto bersama tim Pencak Silat">
+                </div>
+            </div>
+            <div class="modal-footer-gradient"></div> </div>
+    </div>
+
+    <div id="modal-pameran" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2>📸 Pameran Visual with my team</h2>
+                <p>Kurasi adalah seni bercerita. show more design work and photos</p>
+                <a href="https://instagram.com/galeri_bustan" target="_blank">Lihat di Instagram</a>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="img/Galeri bustan 1.jpeg" alt="Event Documantation ">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/galeri bustan 2.jpeg" alt="Event Documantation ">
+                </div>
+            </div>
+            <div class="modal-footer-gradient"></div>
+        </div>
+    </div>
+
+    <div id="modal-ekspedisi" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2>🗺️ Ekspedisi - Dokumentasi Perjalanan</h2>
+                <p>Setiap perjalanan adalah pembelajaran. Mengabadikan keindahan alam dan budaya Jawa Tengah, dari kaki gunung hingga pesisir, melalui lensa kamera saya.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="./img/Atap .jpeg" alt="Atap Jawa Tengah">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/teater.jpeg" alt="Historical preservation">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/Perjalanan.jpeg" alt="Foto potret perjalanan/landscape">
+                </div>
+            </div>
+            <div class="modal-footer-gradient"></div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
